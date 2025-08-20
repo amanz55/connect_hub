@@ -1,0 +1,25 @@
+# Core
+fastapi
+uvicorn[standard]
+
+# ORM and Database
+sqlalchemy
+psycopg2-binary
+
+# Security and Authentication
+passlib[bcrypt]
+python-jose[cryptography]
+
+# Email Validation
+email-validator
+
+# Environment Variables
+python-dotenv
+
+# File Uploads (Async)
+aiofiles
+cloudinary
+python-multipart
+
+#Migrations
+alembic
